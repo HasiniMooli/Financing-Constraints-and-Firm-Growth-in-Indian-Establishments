@@ -1,0 +1,7 @@
+Model_Type,Parameter_Key,Parameter_Description,Coefficient,Survey_SE,Survey_p_val,HC1_SE,HC1_p_val,Statistically_Significant_at_5pct
+Cohort Interaction Model,fy2022,FY 2021-22 Cohort Main Effect,0.055066,0.018456,0.0029,0.015829,0.0005,True
+Cohort Interaction Model,"C(k30, Treatment(reference=0))[T.1.0]:fy2022",k30 Minor x FY 2022 Interaction,-0.017833,0.030639,0.5606,0.024799,0.4721,False
+Cohort Interaction Model,"C(k30, Treatment(reference=0))[T.2.0]:fy2022",k30 Moderate x FY 2022 Interaction,0.034232,0.029054,0.2388,0.023831,0.1509,False
+Cohort Interaction Model,"C(k30, Treatment(reference=0))[T.3.0]:fy2022",k30 Major x FY 2022 Interaction,-0.004223,0.031326,0.8928,0.027869,0.8795,False
+Cohort Interaction Model,"C(k30, Treatment(reference=0))[T.4.0]:fy2022",k30 Very Severe x FY 2022 Interaction,-0.036246,0.062445,0.5616,0.053284,0.4963,False
+Joint Wald Test of 4 Obstacle x Cohort Interactions,All 4 k30 * fy2022 interactions == 0,"Survey F(4, 6368) = 0.9020; HC1 Chi2(4) = 4.8482",0.902,,0.4617,,0.3032,False

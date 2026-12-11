@@ -1,0 +1,11 @@
+Step,Description,Observations,Percent
+1. Initial Sample,Total formal private establishments surveyed in WBES India 2022,9376,100.0
+2. Sales DHS Exclusions,"Missing/DK current sales (d2=-9: 21), historical sales (n3=-9: 23), not in business 3 FYs ago (n3=-7: 118)",143,1.53
+   Valid Sales DHS Sample,"Establishments with valid, bounded Sales DHS growth (preserves 3 zero baselines)",9233,98.47
+3. Employment DHS Exclusions,"Missing/DK current emp (l1=-9: 52), historical emp (l2=-9: 21), not in business 3 FYs ago (l2=-7: 121)",171,1.82
+   Valid Employment DHS Sample,"Establishments with valid, bounded Employment DHS growth (preserves 4 zero baselines)",9205,98.18
+4. Model 1 Complete Cases,"Complete cases on Sales DHS, 3 financing variables, and all 13 control dimensions",8750,93.32
+   Excluded from Model 1,"Item non-response across financing variables (k30: 10, k8: 86, k15d: 257) and controls",483,5.15
+5. Model 2 Complete Cases,"Complete cases on Employment DHS, 3 financing variables, and all 13 control dimensions",8753,93.36
+   Excluded from Model 2,Item non-response across financing variables and controls,452,4.82
+6. Common Complete Cases,Establishments with non-missing data across both sales and employment specifications,8746,93.28

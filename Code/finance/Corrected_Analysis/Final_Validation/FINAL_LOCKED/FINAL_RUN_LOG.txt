@@ -1,0 +1,62 @@
+================================================================================
+FINAL RESEARCH AUDIT & EXECUTION LOG - LOCKED PUBLICATION PACKAGE
+================================================================================
+
+Timestamp Start: 2026-11-02 13:41:58.415136
+Timestamp End:   2026-11-02 13:42:19.308241
+Elapsed Time:    20.89 seconds
+
+Operating System: Windows 11 (Windows 10.0.26300)
+Python Version:   3.13.2 (CPython)
+pandas Version:   3.0.5
+numpy Version:    2.5.2
+statsmodels:      0.15.0
+
+DATASET AUDIT DETAILS:
+- Source Microdata: India-2022-full-data.dta
+- Total Observations (N): 9376
+- Total Variables (K): 331
+- Observed 4-Digit ISIC Rev. 4 Codes (d1a2_v4): 218 unique codes (0 missing, 0 negative)
+- Derived 2-Digit ISIC Divisions (isic2): 42 unique divisions (41 dummies + Div 10 Ref)
+- Observed Sampling Regions (a2): 24 unique regions (23 dummies + Region 1 Ref)
+- Fiscal Year Reference (a20y): 6,449 in FY 2021-22 (68.78%); 2,927 in FY 2020-21 (31.22%)
+- Fiscal Year End Month (a20m): 100.0% March (Month 3)
+
+ESTIMATION SAMPLES & SAMPLE-COUNT RECONCILIATION:
+- Primary Employment DHS Model: N = 8749 (l2 > 0 required)
+  * k30 == 0: 4,030
+  * k30 == 1: 2,003
+  * k30 == 2: 1,623
+  * k30 == 3: 824
+  * k30 == 4: 269 (Confirmed: 51 in FY 2021 + 218 in FY 2022 = 269. The number 409 was an error)
+- Cohort FY 2020-21 Sub-sample: N = 2678 (51 in k30==4)
+- Cohort FY 2021-22 Sub-sample: N = 6071 (218 in k30==4)
+- Sum of Cohorts: 2678 + 6071 = 8749 (Exact match)
+- Primary Sales Common Comparison Sample: N = 8742
+
+PRIMARY REGRESSION RESULTS & HYPOTHESIS TESTS:
+- Primary Employment DHS Very Severe Obstacle (k30==4):
+  * Coefficient: -0.05401
+  * Survey SE: 0.02285, Survey p-value: 0.0181
+  * HC1 SE: 0.02081, HC1 p-value: 0.0095
+- Joint Wald Test of 4 Obstacle Indicators (Employment):
+  * Chi2(4) = 7.276, HC1 p = 0.1220, Survey p = 0.1823 (Insignificant at 10%)
+- Cohort Interaction Test (Pooled Model with fy2022 interactions):
+  * Joint Survey F(4, 6368) = 0.9020, p = 0.4617 (Insignificant; fail to reject cohort equality)
+  * k30==4 * fy2022 Interaction: b = -0.03625, Survey p = 0.5616 (Insignificant)
+
+DELIVERABLES GENERATION STATUS:
+- Table 1 CSV: True
+- Table 2 CSV: True
+- Table 3 CSV: True
+- Table 4 CSV: True
+- Table 5 CSV: True
+- Table 6 CSV: True
+- Table 7 CSV: True
+- Table 8 CSV: True
+- Table 9 CSV: True
+- Table 10 CSV: True
+- Master Excel: True
+- Standalone Script: True
+
+STATUS: ALL CALCULATIONS AND DELIVERABLES COMPLETED AND LOCKED WITH ZERO UNRESOLVED DISCREPANCIES.

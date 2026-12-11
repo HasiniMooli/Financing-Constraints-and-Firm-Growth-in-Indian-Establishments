@@ -1,0 +1,31 @@
+Independent Regressor,Primary: Baseline ln(l2) [Survey-Design] Coef,Primary: Baseline ln(l2) [Survey-Design] SE,Primary: Baseline ln(l2) [WLS-HC1] Coef,Primary: Baseline ln(l2) [WLS-HC1] SE,Comparison: Current ln(l1) [Survey-Design] Coef,Comparison: Current ln(l1) [Survey-Design] SE,Comparison: Current ln(l1) [WLS-HC1] Coef,Comparison: Current ln(l1) [WLS-HC1] SE
+k30: Minor Obstacle (1),-0.0098,(0.0168),-0.0098,(0.0140),-0.0116,(0.0187),-0.0116,(0.0154)
+k30: Moderate Obstacle (2),-0.0113,(0.0172),-0.0113,(0.0140),-0.0198,(0.0191),-0.0198,(0.0154)
+k30: Major Obstacle (3),-0.0252,(0.0185),-0.0252,(0.0168),-0.0379*,(0.0203),-0.0379**,(0.0180)
+k30: Very Severe Obstacle (4),-0.0540**,(0.0229),-0.0540***,(0.0208),-0.0709***,(0.0245),-0.0709***,(0.0220)
+Active Bank Credit (k8: Yes=1),-0.0312,(0.0193),-0.0312*,(0.0170),-0.0327,(0.0221),-0.0327*,(0.0190)
+Personal Loans for Business (k15d: Yes=1),0.0048,(0.0191),0.0048,(0.0166),0.0024,(0.0214),0.0024,(0.0179)
+Establishment Size: Baseline ln(l2),-0.1097***,(0.0125),-0.1097***,(0.0103),—,—,—,—
+Establishment Size: Current ln(l1),—,—,—,—,0.0105,(0.0082),0.0105,(0.0067)
+Establishment Age (Years),0.0007,(0.0010),0.0007,(0.0009),-0.0016,(0.0011),-0.0016*,(0.0009)
+Establishment Age Squared,-0.0000,(0.0000),-0.0000,(0.0000),0.0000,(0.0000),0.0000,(0.0000)
+Legal Status: Traded Shareholding,0.0002,(0.0417),0.0002,(0.0361),-0.0283,(0.0478),-0.0283,(0.0407)
+Legal Status: Non-Traded Shareholding,-0.0099,(0.0308),-0.0099,(0.0263),-0.0499,(0.0340),-0.0499*,(0.0284)
+Legal Status: Partnership,-0.0477*,(0.0275),-0.0477**,(0.0220),-0.0513*,(0.0300),-0.0513**,(0.0238)
+Legal Status: Limited Partnership,0.0433,(0.0356),0.0433,(0.0287),0.0262,(0.0378),0.0262,(0.0304)
+Largest Owner Equity Share (%),-0.0006,(0.0006),-0.0006,(0.0004),0.0001,(0.0006),0.0001,(0.0005)
+Owner is Top Manager (b3a: Yes=1),-0.0325**,(0.0134),-0.0325***,(0.0111),-0.0140,(0.0144),-0.0140,(0.0120)
+Female Ownership Existence (b4: Yes=1),-0.0124,(0.0411),-0.0124,(0.0329),0.0111,(0.0510),0.0111,(0.0403)
+Manager Sector Experience (Years),-0.0011,(0.0007),-0.0011*,(0.0006),-0.0013*,(0.0008),-0.0013**,(0.0006)
+Female Top Manager (b7a: Yes=1),0.0060,(0.0411),0.0060,(0.0322),-0.0032,(0.0458),-0.0032,(0.0349)
+Quality Certification (b8: Yes=1),0.0618***,(0.0230),0.0618***,(0.0196),0.0241,(0.0256),0.0241,(0.0215)
+External Financial Audit (k21: Yes=1),0.0171,(0.0159),0.0171,(0.0130),-0.0027,(0.0176),-0.0027,(0.0143)
+Direct Exporter (d3c > 0),0.0119,(0.0283),0.0119,(0.0230),0.0110,(0.0316),0.0110,(0.0258)
+Constant,0.5903***,(0.0752),0.5903***,(0.0612),0.2976***,(0.0782),0.2976***,(0.0628)
+Industry Fixed Effects (ISIC Rev 4),Yes (52 divisions),,Yes (52 divisions),,Yes (52 divisions),,Yes (52 divisions),
+Regional Fixed Effects (States),Yes (24 regions),,Yes (24 regions),,Yes (24 regions),,Yes (24 regions),
+Sampling Weights,Yes (wmedian),,Yes (wmedian),,Yes (wmedian),,Yes (wmedian),
+Variance Estimator,Taylor Linearization (scaled),,Robust HC1,,Taylor Linearization (scaled),,Robust HC1,
+Observations (N),"8,749",,"8,749",,"8,753",,"8,753",
+R-squared,0.2762,,0.2762,,0.1833,,0.1833,
+Active Strata / Singletons,2381 / 900,,—,,2381 / 900,,—,

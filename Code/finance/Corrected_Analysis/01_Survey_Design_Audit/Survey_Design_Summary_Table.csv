@@ -1,0 +1,10 @@
+Sample / Model,Observations (N),Unique Establishments (idstd),Unique PSUs,Active Strata,Singleton Strata (n=1),Pair Strata (n=2),Multi-Unit Strata (n>=3),Min Stratum Size,Max Stratum Size,Sum of Weights (wmedian)
+Full Survey Dataset,9376,9376,9376,2443,898,373,1172,1,110,1928953.62
+Sales DHS Valid Sample,9233,9233,9233,2431,892,381,1158,1,104,1865643.25
+Employment DHS Valid Sample,9205,9205,9205,2431,896,379,1156,1,104,1858035.62
+"Model 1 Sample (Sales, Current Size log_l1)",8750,8750,8750,2380,899,384,1097,1,99,1777913.12
+"Model 1 Sample (Sales, Baseline Size log_l2)",8766,8766,8766,2382,898,384,1100,1,98,1784278.5
+"Model 2 Sample (Emp, Primary Baseline Size log_l2)",8749,8749,8749,2381,900,381,1100,1,98,1778742.0
+"Model 2 Sample (Emp, Comparison Current Size log_l1)",8753,8753,8753,2381,900,381,1100,1,99,1779774.0
+Sales Models Common Sample (log_l1 and log_l2),8742,8742,8742,2380,899,384,1097,1,98,1776502.0
+All Models Common Sample (Sales & Emp),8742,8742,8742,2380,899,384,1097,1,98,1776502.0

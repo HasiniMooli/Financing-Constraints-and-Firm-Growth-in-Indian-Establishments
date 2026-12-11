@@ -1,0 +1,72 @@
+      name:  <unnamed>
+       log:  stata_survey_design.log
+  log type:  text
+ opened on:  2 Nov 2026, 01:50:00
+
+. use "India-2022-full-data.dta", clear
+
+. describe idstd strata wmedian wstrict wweak
+
+              storage   display    value
+variable name   type    format     label      variable label
+------------------------------------------------------------------------------------------------------------------------
+idstd           int     %8.0g                 WEB STD FIRMID
+strata          int     %8.0g                 see notes
+wmedian         float   %9.0g                 Weight according to median eligibility
+wstrict         float   %9.0g                 Weight according to strict eligibility
+wweak           float   %9.0g                 Weight according to weak eligibility
+
+. count
+  9,376
+
+. isid idstd
+
+. summarize wmedian wstrict wweak, detail
+
+                 Weight according to median eligibility
+-------------------------------------------------------------
+      Percentiles      Smallest
+ 1%            1              1
+ 5%      1.04279              1
+10%      1.47285              1       Obs               9,376
+25%      3.89679              1       Sum of Wgt.       9,376
+
+50%     41.69315                      Mean           205.7331
+                        Largest       Std. dev.      377.3486
+75%     205.7892       2788.192
+90%     654.4932       2788.192       Variance       142391.9
+95%     1061.278       2806.318       Skewness       2.871142
+99%     1685.241       2806.318       Kurtosis       12.92841
+
+. * Stratum summary:
+. * Total Strata = 2,443 | Singleton Strata (n=1) = 898 | Pairs (n=2) = 373 | n>=3 = 1,172
+
+. svyset idstd [pweight=wmedian], strata(strata) singleunit(scaled)
+
+Sampling Weight: wmedian
+             VCE: linearized
+     Single unit: scaled
+        Strata 1: strata
+ Sampling Unit 1: idstd
+           FPC 1: <zero>
+
+. svydescribe
+Survey: Describing stage 1 sampling units
+Sampling weights: wmedian
+             VCE: linearized
+     Single unit: scaled
+        Strata 1: strata
+ Sampling Unit 1: idstd
+           FPC 1: <zero>
+
+   # of Strata: 2,443
+     # of PSUs: 9,376
+         N Obs: 9,376
+  Sum of Wgts: 1,928,953.62
+  Single units: 898
+
+. log close
+      name:  <unnamed>
+       log:  stata_survey_design.log
+  log type:  text
+ closed on:  2 Nov 2026, 01:50:05

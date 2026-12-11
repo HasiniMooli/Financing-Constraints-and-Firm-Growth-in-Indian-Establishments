@@ -1,0 +1,34 @@
+Model_Name,Sample_N,Size_Control,Variable_Name,Variable_Description,Coefficient,Survey_SE,Survey_p_val,HC1_SE,HC1_p_val
+Primary Employment DHS Model,8749,Baseline ln(l2),k30: Minor Obstacle,Perceived access-to-finance minor obstacle (Ref: No Obstacle),-0.009774,0.016839,0.5616,0.014046,0.4865
+Primary Employment DHS Model,8749,Baseline ln(l2),k30: Moderate Obstacle,Perceived access-to-finance moderate obstacle (Ref: No Obstacle),-0.011319,0.017167,0.5097,0.013959,0.4175
+Primary Employment DHS Model,8749,Baseline ln(l2),k30: Major Obstacle,Perceived access-to-finance major obstacle (Ref: No Obstacle),-0.025159,0.018513,0.1742,0.016776,0.1337
+Primary Employment DHS Model,8749,Baseline ln(l2),k30: Very Severe Obstacle,Perceived access-to-finance very severe obstacle (Ref: No Obstacle),-0.054007,0.022853,0.0181,0.020812,0.0095
+Primary Employment DHS Model,8749,Baseline ln(l2),Active Bank Credit (k8),Establishment has open loan or line of credit from formal bank,-0.031215,0.019314,0.1061,0.016952,0.0656
+Primary Employment DHS Model,8749,Baseline ln(l2),Personal Borrowing for Business (k15d),Owners/managers took personal loan for business activities,0.004786,0.019098,0.8021,0.016573,0.7728
+Primary Employment DHS Model,8749,Baseline ln(l2),Firm Age (Years),Completed years since formal establishment registration,0.00066,0.001032,0.5222,0.000864,0.4446
+Primary Employment DHS Model,8749,Baseline ln(l2),Owner is Top Manager (b3a),Principal owner is also the top executive/manager,-0.032463,0.013432,0.0157,0.011128,0.0035
+Primary Employment DHS Model,8749,Baseline ln(l2),Female Ownership Existence (b4),Establishment has at least one female owner,-0.012351,0.041077,0.7637,0.032937,0.7077
+Primary Employment DHS Model,8749,Baseline ln(l2),External Financial Audit (k21),Financial statements certified by independent external auditor,0.017068,0.015868,0.2821,0.013012,0.1896
+Primary Employment DHS Model,8749,Baseline ln(l2),Direct Exporter (d3c > 0),Establishment directly exports goods or services,0.011939,0.028299,0.6731,0.023037,0.6043
+Sales DHS Model A,8742,Current ln(l1),k30: Minor Obstacle,Perceived access-to-finance minor obstacle (Ref: No Obstacle),-0.011796,0.020497,0.565,0.017259,0.4943
+Sales DHS Model A,8742,Current ln(l1),k30: Moderate Obstacle,Perceived access-to-finance moderate obstacle (Ref: No Obstacle),-0.02593,0.019641,0.1868,0.017345,0.1349
+Sales DHS Model A,8742,Current ln(l1),k30: Major Obstacle,Perceived access-to-finance major obstacle (Ref: No Obstacle),-0.027098,0.021367,0.2048,0.019253,0.1593
+Sales DHS Model A,8742,Current ln(l1),k30: Very Severe Obstacle,Perceived access-to-finance very severe obstacle (Ref: No Obstacle),-0.046371,0.041386,0.2626,0.034633,0.1806
+Sales DHS Model A,8742,Current ln(l1),Active Bank Credit (k8),Establishment has open loan or line of credit from formal bank,-0.035035,0.03009,0.2443,0.026347,0.1836
+Sales DHS Model A,8742,Current ln(l1),Personal Borrowing for Business (k15d),Owners/managers took personal loan for business activities,-0.008902,0.030938,0.7735,0.027986,0.7504
+Sales DHS Model A,8742,Current ln(l1),Firm Age (Years),Completed years since formal establishment registration,-9.9e-05,0.00122,0.9354,0.00102,0.9227
+Sales DHS Model A,8742,Current ln(l1),Owner is Top Manager (b3a),Principal owner is also the top executive/manager,-0.045096,0.014838,0.0024,0.012851,0.0004
+Sales DHS Model A,8742,Current ln(l1),Female Ownership Existence (b4),Establishment has at least one female owner,0.083522,0.051786,0.1068,0.041648,0.0449
+Sales DHS Model A,8742,Current ln(l1),External Financial Audit (k21),Financial statements certified by independent external auditor,0.040459,0.016464,0.014,0.014008,0.0039
+Sales DHS Model A,8742,Current ln(l1),Direct Exporter (d3c > 0),Establishment directly exports goods or services,0.107027,0.033072,0.0012,0.029343,0.0003
+Sales DHS Model B,8742,Baseline ln(l2),k30: Minor Obstacle,Perceived access-to-finance minor obstacle (Ref: No Obstacle),-0.011878,0.020342,0.5593,0.017123,0.4879
+Sales DHS Model B,8742,Baseline ln(l2),k30: Moderate Obstacle,Perceived access-to-finance moderate obstacle (Ref: No Obstacle),-0.024305,0.019443,0.2113,0.017178,0.1571
+Sales DHS Model B,8742,Baseline ln(l2),k30: Major Obstacle,Perceived access-to-finance major obstacle (Ref: No Obstacle),-0.024265,0.021161,0.2516,0.019019,0.202
+Sales DHS Model B,8742,Baseline ln(l2),k30: Very Severe Obstacle,Perceived access-to-finance very severe obstacle (Ref: No Obstacle),-0.042324,0.040833,0.3,0.034244,0.2165
+Sales DHS Model B,8742,Baseline ln(l2),Active Bank Credit (k8),Establishment has open loan or line of credit from formal bank,-0.03352,0.029826,0.2611,0.026055,0.1983
+Sales DHS Model B,8742,Baseline ln(l2),Personal Borrowing for Business (k15d),Owners/managers took personal loan for business activities,-0.008598,0.030511,0.7781,0.027561,0.7551
+Sales DHS Model B,8742,Baseline ln(l2),Firm Age (Years),Completed years since formal establishment registration,0.000459,0.001206,0.7035,0.00101,0.6495
+Sales DHS Model B,8742,Baseline ln(l2),Owner is Top Manager (b3a),Principal owner is also the top executive/manager,-0.048899,0.01478,0.0009,0.012754,0.0001
+Sales DHS Model B,8742,Baseline ln(l2),Female Ownership Existence (b4),Establishment has at least one female owner,0.082701,0.05069,0.1028,0.040846,0.0429
+Sales DHS Model B,8742,Baseline ln(l2),External Financial Audit (k21),Financial statements certified by independent external auditor,0.044574,0.016314,0.0063,0.01386,0.0013
+Sales DHS Model B,8742,Baseline ln(l2),Direct Exporter (d3c > 0),Establishment directly exports goods or services,0.10709,0.032986,0.0012,0.029077,0.0002

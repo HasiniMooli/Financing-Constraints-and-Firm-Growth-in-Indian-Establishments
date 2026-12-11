@@ -1,0 +1,13 @@
+Model,Test_Description,Null_Hypothesis,Estimate_or_Chi2,DF,Survey_SE,Survey_p_val,HC1_SE,HC1_p_val,Significant_at_5pct_Survey,Significant_at_5pct_HC1,Empirical_Conclusion
+Employment DHS (Baseline ln(l2)),Ordered Linear Trend (k30: 0 to 4),beta_trend = 0,-0.00934,1,0.005,0.0618,0.00436,0.032,False,True,Insignificant at 5% under Survey design (p=0.0618); significant at 5% under HC1 (p=0.0320)
+Employment DHS (Baseline ln(l2)),Joint Test of All 4 Obstacle Indicators,beta_1 = beta_2 = beta_3 = beta_4 = 0,7.276,4,,0.1823,,0.122,False,False,Not significant at 10% under HC1 (p=0.1220) or Survey design (p=0.1633); do not claim marginal significance
+Employment DHS (Baseline ln(l2)),Adjacent Contrast: Moderate vs. Minor,beta_2 - beta_1 = 0,-0.00154,1,0.01766,0.9303,0.01509,0.9185,False,False,Statistically indistinguishable from zero (p > 0.90)
+Employment DHS (Baseline ln(l2)),Adjacent Contrast: Major vs. Moderate,beta_3 - beta_2 = 0,-0.01384,1,0.0197,0.4824,0.01718,0.4206,False,False,Statistically indistinguishable from zero (p > 0.40)
+Employment DHS (Baseline ln(l2)),Adjacent Contrast: Very Severe vs. Major,beta_4 - beta_3 = 0,-0.02885,1,0.02488,0.2463,0.02225,0.1948,False,False,Statistically indistinguishable from zero (p=0.1948); no established step-wise threshold between major and very severe
+Employment DHS (Baseline ln(l2)),Extreme Contrast: Very Severe vs. No Obstacle,beta_4 = 0,-0.05401,1,0.02285,0.0181,0.02081,0.0095,True,True,Statistically significant negative deficit under both Survey (p=0.0181) and HC1 (p=0.0095)
+Sales DHS (Current ln(l1)),Ordered Linear Trend (k30: 0 to 4),beta_trend = 0,-0.01091,1,0.00631,0.0836,0.00552,0.048,False,True,Insignificant at 5% under Survey design (p=0.0836); significant at 5% under HC1 (p=0.0480)
+Sales DHS (Current ln(l1)),Joint Test of All 4 Obstacle Indicators,beta_1 = beta_2 = beta_3 = beta_4 = 0,4.022,4,,0.5401,,0.403,False,False,Statistically insignificant under both Survey (p=0.4907) and HC1 (p=0.4030)
+Sales DHS (Current ln(l1)),Adjacent Contrast: Moderate vs. Minor,beta_2 - beta_1 = 0,-0.0142,1,0.02354,0.5465,0.02017,0.4815,False,False,Statistically indistinguishable from zero (p > 0.45)
+Sales DHS (Current ln(l1)),Adjacent Contrast: Major vs. Moderate,beta_3 - beta_2 = 0,-0.00123,1,0.02465,0.9603,0.0218,0.9551,False,False,Statistically indistinguishable from zero (p > 0.95)
+Sales DHS (Current ln(l1)),Adjacent Contrast: Very Severe vs. Major,beta_4 - beta_3 = 0,-0.01928,1,0.04044,0.6336,0.03373,0.5677,False,False,Statistically indistinguishable from zero (p > 0.55)
+Sales DHS (Current ln(l1)),Extreme Contrast: Very Severe vs. No Obstacle,beta_4 = 0,-0.04645,1,0.04139,0.2618,0.03464,0.18,False,False,Statistically insignificant under both Survey (p=0.2618) and HC1 (p=0.1806)

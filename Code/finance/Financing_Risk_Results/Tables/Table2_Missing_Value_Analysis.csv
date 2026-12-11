@@ -1,0 +1,23 @@
+Variable,Variable Label / Meaning,Unit / Scale,Total Obs,Valid Obs,System Missing (NaN),Negative Special Codes [Code: Count],Total Missing / Non-Response,Missing Pct (%)
+d2,Sales in Latest Fiscal Year,INR,9376,9355,0,-9: 21,21,0.22
+n3,Sales Three Fiscal Years Ago,INR,9376,9235,0,-9: 23; -7: 118,141,1.5
+l1,Current Permanent Full-Time Employees,Headcount,9376,9324,0,-9: 52,52,0.55
+l2,Permanent Full-Time Employees 3 FYs Ago,Headcount,9376,9234,0,-9: 21; -7: 121,142,1.51
+k30,Access to Finance Obstacle,0 to 4,9376,9348,0,-9: 10; -7: 18,28,0.3
+k8,Active Loan or Line of Credit,"1=Yes, 2=No",9376,9262,0,-9: 114,114,1.22
+k15d,Personal Loans Used for Business,"1=Yes, 2=No",9376,9089,0,-9: 287,287,3.06
+b5,Year Began Operations,Year,9376,9368,0,-9: 8,8,0.09
+a20y,Close Year of Last Fiscal Year,Year,9376,9376,0,None,0,0.0
+b1,Legal Status of Firm,1 to 5,9376,9376,0,None,0,0.0
+b3,Largest Owner Ownership Share,Percentage,9376,9356,0,-9: 20,20,0.21
+b3a,Owner is Top Manager,"1=Yes, 2=No",9376,9366,0,-9: 10,10,0.11
+b4,Female Ownership Existence,"1=Yes, 2=No",9376,9350,0,-9: 26,26,0.28
+b7,Manager Experience in Sector,Years,9376,9371,0,-9: 5,5,0.05
+b7a,Female Top Manager,"1=Yes, 2=No",9376,9365,0,-9: 11,11,0.12
+b8,Quality Certification,"1=Yes, 2=No",9376,9301,0,-9: 70; -6: 5,75,0.8
+k21,External Financial Audit,"1=Yes, 2=No",9376,9293,0,-9: 83,83,0.89
+d3c,Direct Export Share,Percentage,9376,9341,0,-9: 35,35,0.37
+d1a2_v4,ISIC Rev 4 Main Activity,4-digit Code,9376,9376,0,None,0,0.0
+a2,Sampling Region,1 to 24,9376,9376,0,None,0,0.0
+wmedian,Sampling Weight (Median Eligibility),Weight,9376,9376,0,None,0,0.0
+strata,Sampling Strata Identifier,Strata Code,9376,9376,0,None,0,0.0

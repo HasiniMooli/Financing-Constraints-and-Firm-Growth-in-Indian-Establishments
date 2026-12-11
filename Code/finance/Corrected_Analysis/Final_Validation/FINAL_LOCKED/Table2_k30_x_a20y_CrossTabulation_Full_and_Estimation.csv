@@ -1,0 +1,7 @@
+Sample_Definition,Fiscal_Year_Cohort,k30_Negative_DK_Refusal (-9),k30_Negative_NA (-7),k30_0_No_Obstacle,k30_1_Minor_Obstacle,k30_2_Moderate_Obstacle,k30_3_Major_Obstacle,k30_4_Very_Severe_Obstacle,Total_Establishments
+1. Full Dataset Raw Sample,Cohort FY 2020-21 (a20y==2021),0,0,1344,642,572,305,59,2927
+1. Full Dataset Raw Sample,Cohort FY 2021-22 (a20y==2022),0,0,3005,1484,1163,556,218,6449
+1. Full Dataset Raw Sample,Combined Total (Full Sample),0,0,4349,2126,1735,861,277,9376
+"2. Primary Employment Estimation Sample (N=8,749)",Cohort FY 2020-21 (a20y==2021),0,0,1227,593,522,285,51,2678
+"2. Primary Employment Estimation Sample (N=8,749)",Cohort FY 2021-22 (a20y==2022),0,0,2803,1410,1101,539,218,6071
+"2. Primary Employment Estimation Sample (N=8,749)",Combined Total (Pooled Model),0,0,4030,2003,1623,824,269,8749

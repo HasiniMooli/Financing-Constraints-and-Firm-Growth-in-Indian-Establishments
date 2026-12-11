@@ -1,0 +1,10 @@
+Variable,Category Code,Category Description,Unweighted Count,Unweighted Pct (%),Weighted Population Estimate,Weighted Pct (%)
+k30 (Access to Finance Obstacle),0,No Obstacle,4349,46.52,850432.8,44.16
+k30 (Access to Finance Obstacle),1,Minor,2126,22.74,455588.0,23.66
+k30 (Access to Finance Obstacle),2,Moderate,1735,18.56,356184.0,18.5
+k30 (Access to Finance Obstacle),3,Major,861,9.21,191222.6,9.93
+k30 (Access to Finance Obstacle),4,Very Severe,277,2.96,72168.9,3.75
+k8 (Active Credit Line / Loan),0,No Active Line of Credit/Loan,8169,88.2,1.697186e+06,88.8
+k8 (Active Credit Line / Loan),1,Has Active Line of Credit/Loan,1093,11.8,214162.1,11.2
+k15d (Personal Loans for Business),0,No Personal Loans Used for Business,8475,93.24,1.7620428e+06,93.38
+k15d (Personal Loans for Business),1,Personal Loans Used for Business,614,6.76,125017.7,6.62

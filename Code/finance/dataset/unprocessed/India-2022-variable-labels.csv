@@ -1,0 +1,332 @@
+variable_name,variable_label,has_value_labels
+idstd,WEB STD FIRMID,False
+id,Firm ID,False
+a4a,Industry Sampling Sector,False
+a6a,Sampling Size,False
+a2,Sampling Region,False
+a4b_v4,"Industry Screener Sector, ISIC 4",False
+a0,Questionnaire,False
+a3a,Region of The Establishment,False
+a6c,Screener Size,False
+a6b,"Screener Size, Categorical",False
+a14d,Day,False
+a14m,Month,False
+a14y,Year,False
+a14h,Hour,False
+a14min,Minutes,False
+a1,Country Code,False
+a12,Interviewer Number,False
+a1a,Language of The Interview,False
+a1c,Sample Frame Level,False
+a7,Establishment part of a multi-establishment Firm?,False
+a7a,Number of Establishments In The Firm,False
+a7b,Is This Establishment The Headquarters Location?,False
+a11,"If Hq, Financial Statements Independent of The Rest of Establishment",False
+a7c,Does This Headquarters Location Engage In Production or Sales At This Location?,False
+a9,Establishment'S Financial Statements Prepared Separately From Hq Statements,False
+ic1,"Respondent understands purpose of Survey, COVID19 protocols and provides consent",False
+a20y,Close Year of The Last Completed Fiscal Year,False
+a20m,Close Month of The Last Completed Fiscal Year,False
+a20d,Close Day of The Last Completed Fiscal Year,False
+b1,Legal Status of The Firm,False
+b1x,Other (Specify),False
+b3,What Percentage of This Firm Does The Largest Owner(S) Own?,False
+b3a,Is the largest owner also the top manager,False
+b2a,"% Owned By Private Domestic Individuals, Companies or organizations",False
+b2b,"% Owned By Private Foreign Individuals, Companies or organizations",False
+b2c,% Owned By Government/State,False
+b2d,% Owned By Other,False
+b4,"Amongst The Owners of The Firm, Are There Any Females?",False
+b4a,% of The Firm Owned By Females,False
+b5,Year Establishment Began Operations,False
+b6,Number of Full-Time Employees of The Establishment When It Started Operations,False
+b6b,In What Year Was This Establishment Formally Registered?,False
+b7,How Many Years of Experience Working In This Sector Does The Top Manager Have?,False
+b7a,Is The Top Manager Female?,False
+b8,Does Establishment Have An Internationally-Recognized Quality Certification?,False
+b8x,Specify The Internationally-Recognized Quality Certifications,False
+c3,Application To Obtain An Electrical Connection Submitted Over The Last 2 Years,False
+c4,How Many Days Did It Take For You To Receive An Electrical Connection Service?,False
+c5,Informal Gift/Payment Expected or Requested For An Electrical Connection?,False
+c6,"Over Last FY, Did This Establishment Experience Power Outages?",False
+c7,Number of Power Outages Experienced In A Typical Month In Last Fiscal Year,False
+c8a,Average Duration of Power Outages: Hours,False
+c8b,Average Duration of Power Outages: Minutes,False
+c9a,"In Last FY, Losses As % of Annual Sales Due To Power Outages",False
+c9b,"In Last FY, Value of Losses Due To Power Outages",False
+c10,Generator Shared or Owned Over The Course of Last Fiscal Year?,False
+c11,% Electricity From Generator Owned/Shared By The Establishment In Last FY,False
+c12,Application To Obtain A Water Connection Submitted Over The Last 2 Years,False
+c13,How Many Days Did It Take For You To Obtain A Water Connection?,False
+c14,"When You Applied For A Water Connection, Was An Informal Gift/Payment Requested?",False
+c15,Did You Experience Insufficient Water Supply For Production In Last FY?,False
+c16,Frequency of Incidents of Water Shortages In A Typical Month In Last FY,False
+c17,Average Length of Water Shortages (Affecting Production) In Last Fiscal Year,False
+IND1,Establishment experienced insufficient internet for business in last fiscal year,True
+IND2,Number of internet connection incidents in typical month last fiscal year,True
+IND3,Average Duration of of Indicents of Insufficient Internet Connection (Hours),True
+c22b,Establishment Has Its Own Website,False
+c30a,How Much of An Obstacle: Electricity To Operations of This Establishment?,False
+d1a1a,Establishment'S Main Product/Service Last FY,False
+d1a1x,Main Product/Service (By The Largest % of Annual Sales) In Last Fiscal Year,False
+d1a6a,Total number of all rooms,False
+d1a6b,Total area of all rooms,False
+d1a6c,Unit of area,False
+d1a6cx,D1A6CX Specify Others,False
+d1a3,Main Product/Service: Percent of Total Annual Sales,False
+d2,"In Last Fiscal Year, What Were This EstablishmentâS Total Annual Sales?",False
+d2x,Please Also Write Out The Number,False
+IND4,% of Sales Last FY: Internet Transactions,True
+d2a1,"In Last FY Minus One, What Were This EstablishmentâS Total Annual Sales?",False
+d2a1x,Please Also Write Out The Number,False
+n3,What Were The Establishment Sales 3 Years Ago,False
+d3a,% of Sales: National Sales,False
+d3b,% of Sales: Indirect Exports,False
+d3c,% of Sales: Direct Exports,False
+d4,"In Last FY, Avg. Num. of Days For Exported Goods To Clear Customs?",False
+d5a,"In Clearing Exports Through Customs,Informal Gift/Payment Expected or Requested?",False
+d8,In What Year Did This Establishment First Export Directly or Indirectly?,False
+d10,"In Last FY, % of Value of Products Lost In Transit Due To Theft",False
+d11,"In Last FY, % of Value of Products Lost In Transit Due To Breakage or Spoilage?",False
+d12a,% of Material Inputs And Supplies of Domestic origin In Last Fiscal Year,False
+d12b,% of Material Inputs And Supplies of Foreign origin In Last Fiscal Year,False
+d13,Were Any of These Material Inputs And Supplies Imported Directly?,False
+d14,Avg. Num. of Days For Imported Goods To Clear Customs In Last Fiscal Year,False
+d15a,"In Clearing Imports Through Customs,Informal Gift/Payment Expected or Requested?",False
+ASCd9a,Personal Relationship and Trust: Effective in Preventing Problems W/ Suppliers,False
+ASCd9b,Mutual Interest in Keeping Business Relations: Preventing Problems W/ Suppliers,False
+ASCd9c,Intervention of Non-Paid Third-Parties: Preventing Problems W/ Suppliers,False
+ASCd9d,"Paid, Private Dispute Resolution: Preventing Problems W/ Suppliers",False
+ASCd9e,Assistance of Government Officials: Preventing Problems W/ Suppliers,False
+ASCd9f,Legal System: Effective in Preventing Problems With Suppliers,False
+IND5,"In Last FY, Contractual Disputes With Suppliers or Customers?",True
+IND6,"In Last FY, How Many Contractual Disputes With Suppliers or Customers?",True
+IND7,Primary Dispute Resolution Mechanism Used by this Establishment?,True
+IND8,Process Done in Person or Online?,True
+IND9,Value (In Rupees) Typical Contractual Dispute With Suppliers or Customers,True
+IND10,How Long Does it Typically Take to Resolve a Contractual Dispute?,True
+IND11,Average cost of typical contract dispute with suppliers/customers (Rupees),True
+IND12,How Does Opposing Party In Dipsute Compare to Size of this Establishment?,True
+d30a,How Much of An Obstacle: Transport?,False
+d30b,How Much of An Obstacle: Customs And Trade Regulations?,False
+r1,What Happened When Problem In The Production Process/Services Provision Arose?,False
+experiment1,Experiment number 1,False
+r2,Did This Establishment Monitor Any Production/Service Performance Indicators?,False
+r3,How Many Production/Service Provision Performance Indicators Were Monitored?,False
+MPr3,How many indicators were monitored for production/service last fiscal year?,False
+experiment2,Experiment number 2,False
+r4,Did This Establishment Have Production/Service Provision Targets?,False
+r5,What Best Describes The Time Frame of Production/Service Provision Targets?,False
+MPr5,What describes production/service targets time frame last fiscal year?,False
+r6,How Easy To Achieve Its Production/Service Provision Targets?,False
+r7,Who Was Aware of The Production/Service Provision Targets At This Establishment?,False
+experiment3,Experiment number 3,False
+r8,Was There Performance Bonuses Based On Production/Service Provision Targets?,False
+r9,What Were Managers' Performance Bonuses Usually Based On?,False
+MPr9,"Last FY, What Were Managers' Performance Bonuses Usually Based On?",False
+r10,What Was The Primary Way Non-Managers Were Promoted?,False
+r11,When Was An Under-Performing Non-Manager Reassigned or Dismissed?,False
+e1,"In Last FY, Main Market For Establishment'S Main Product",False
+e2b,Competitors For The Main Product/Service In The Main Market,False
+e6,Do You Use Technology Licensed From A Foreign-Owned Company?,False
+e11,Does This Establishment Compete Against Unregistered or Informal Firms?,False
+e30,How Much of An Obstacle: Practices of Competitors In Informal Sector?,False
+h1,New Products/Services Introduced Over Last 3 Yrs,False
+h2,New Products/Services Also New For Thr Establishment'S Main Market,False
+h3x,Describe In Detail The Main New or Significantly Improved Product or Service,False
+h4x,Describe How The Main New/Significantly Improved Product or Service Is Different,False
+h5,"During Last 3 Yrs, Establishment Introduced New/Significantly Improved Process",False
+h6x,Describe Main New/Significantly Improved Process This Establishment Introduced,False
+h7x,How The Main New/Significantly Improved Process Is Different,False
+h8,"During Last Fiscal Year, Establishment Spent On R&D (Excl Market Research)?",False
+h9,"How Much Spent On R&D, Either In-House or External?",False
+f1,"In Last FY, What Was The Capacity Utilization (%) of This Establishment?",False
+f2,Number of Hours Per Week Operated By The Establishment In Last Fiscal Year,False
+COVb1a,Business Temporarily Closed Due to COVID Outbreak?,False
+COVb1b,"Since COVID-19 outbreak, for how many weeks has this establishment been closed?",False
+IND13,Does establishment use formal lean manufacturing or operations?,True
+g6a,Percentage of The Building Occupied: Owned By This Establishment,False
+g1a,Percentage of The Land Occupied: Owned By This Establishment,False
+g2,Applic. To Obtain A Construction-Related Permit Submitted Over The Last 2 Years,False
+g3,How Many Days Did It Take For You To Obtain A Construction-Related Permit?,False
+g4,Informal Gift/Payment Expected or Requested For A Construction-Related Permit,False
+g5a,What Is The Total Selling Area In This Establishment?,False
+g5b,The Area Is Measured In:,False
+g5bx,Specify Other Units (If Not Included Above) The Area Is Measured In,False
+g30a,How Much of An Obstacle: Access To Land?,False
+i1,"In Last FY, Did This Establishment Pay For Security?",False
+i2a,Percentage of Total Annual Sales Paid For Security In Last Fiscal Year,False
+i2b,"In Last Fiscal Year, What Is The Total Annual Cost of Security?",False
+i3,"Losses Due To Theft, Robbery, Vandalism or Arson Experienced In Last Fiscal Year",False
+i4a,"Losses Due To Theft, Robbery, Vandalism or Arson In Last FY (% of Sales)",False
+i4b,"Value of Losses Due To Theft, Robbery, Vandalism or Arson In Last FY",False
+i30,"How Much of An Obstacle: Crime, Theft And Disorder?",False
+BMGc1,"Last 3 Yrs, did this establishment monitor its energy consumption?",False
+BMGc23a,"Last 3 Yrs, did this establishment adopt: Heating and cooling improvements?",False
+BMGc23c,"Last 3 Yrs, did this establishment adopt: Machinery and equipment upgrades?",False
+BMGc23d,"Last 3 Yrs, did this establishment adopt: Energy management?",False
+BMGc23e,"Did establishment adopt waste minimization, recycling in last 3 years?",False
+BMGc23f,"Last 3 Yrs, did this establishment adopt: Air pollution control measures?",False
+BMGc23g,"Last 3 Yrs, did this establishment adopt: Water management?",False
+BMGc23h,"Last 3 Yrs, did this establishment adopt: Upgrades of vehicles ?",False
+BMGc23i,"Last 3 Yrs, did this establishment adopt: Improvements to lighting systems?",False
+BMGc23j,"Last 3 Yrs, did this establishment adopt: Other pollution control measures?",False
+k3a,% of Working Capital Financed From Internal Funds/Retained Earnings,False
+k3bc,% of Working Capital Borrowed From Banks,False
+k3e,% of Working Capital Borrowed From Non-Bank Financial Institutions,False
+k3f,% of Working Capital Purchased On Credit/Advances From Suppliers /Customers,False
+k3hd,"% of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)",False
+k4,Did This Establishment Purchase Any Fixed Assets In Last FY?,False
+n5a,Total Annual Expenditure For Purchases of Equipment In Last FY,False
+n5b,Total Annual Expenditure For Purchases of Land And Buildings In Last FY,False
+k5a,"Last FY, % Fixed Assets Funded By: Internal Funds/Retained Earnings",False
+k5a1,Fixed Assets - Value Internal Funds or Retained Earnings,False
+k5i,"Last FY, % Fixed Assets Funded By: Ownersâ Contributions or Issued New Equity",False
+k5i1,Fixed Assets - Value Ownersâ Contribution or Issued New Equity Shares,False
+k5bc,"Last FY, % Fixed Assets Funded By: Bank Borrowing",False
+k5bc1,Fixed Assets - Value Borrowed From Banks,False
+k5e,"Last FY, % Fixed Assets Funded By: Non-Bank Financial Institutions",False
+k5e1,Fixed Assets - Value Borrowed From Non-Bank Financial Institutions,False
+k5f,"Last FY, % Fixed Assets Funded By: Credit From Suppliers/Advances From Customers",False
+k5f1,"Fixed Assets - Value Purchases On Credit From Suppliers, Advances From Customers",False
+k5hdj,"Last FY, % Fixed Assets Funded By: Other (Money Lenders\Friends\Relatives\Etc)",False
+k5hdj1,Fixed Assets - Value Other,False
+k4b,Purchase Any New/Used Fixed Assets?,False
+n5c,Total Annual Expenditure For Purchases of Equipment In Year Prior To Last FY,False
+n5d,Total Annual Expenditure On Land And Buildings In Year Prior To Last FY,False
+IND14,"Last FY, Sold Goods or Services On Credit?",True
+IND15,"Length, on average, for the good or service sold on credit to be fully repaid?",True
+IND16,"Last FY, this establishment face delayed payment from customers?",True
+IND17,Do delayed payments cause liquidity/financing problems for establishment?,True
+IND18,"Last FY, which type of customers fell in delayed payments most frequently?",True
+k6,Does This Establishment Have A Checking And\or Saving Account?,False
+k7,"At This Time, Does This Establishment Have An Overdraft Facility?",False
+k8,Establishment Has A Line of Credit or Loan From A Financial Institution?,False
+k9,Type of Financial Institution That Granted The Line of Credit or Loan,False
+k10,Year When The Most Recent Loan/Line of Credit Approved,False
+k11,"For The Most Recent Loan, What Was The Value At The Time of Approval?",False
+k13,Financing Required For The Most Recent Line of Credit or Loan,False
+k14a,"Type of Collateral Required For The Most Recent Loan? Land, Buildings",False
+k14b,Type of Collateral Required For The Most Recent Loan? Equipment,False
+k14c,Type of Collateral Required For The Most Recent Loan? Accounts,False
+k14d,Type of Collateral Required For The Most Recent Loan? Personal Assets,False
+k14e,Type of Collateral Required For The Most Recent Loan? Other,False
+k15a,Value of Collateral Required For The Most Recent Credit/Loan,False
+k15b,Total Number of Open Lines of Credit and Outstanding Loans,False
+k15c,Total Outstanding Balance of All Open Lines of Credit and Loans (LCU),False
+COVk15,"Outstanding balance (Rupees) of credit/loans on January 1st, 2020?",False
+k15d,Outstanding Personal Loans Used To Finance Establishment'S Business Activities?,False
+k16,"In Last FY, Did Establishment Apply For New Loans/Lines of Credit?",False
+k17,Main Reason For Not Applying For New Loans or New Lines of Credit,False
+ASCk17,Has establishment considered completing loan/credit app online or through app?,False
+ASCk18,Has establishment completed most recent app online or through app?,False
+ASCk19,Main reason for not completing the application online or through an app?,False
+k20a1,What Was The Outcome of That Most Recent Application For Loan/Line of Credit?,False
+k21,Financial Statements Checked & Certified By External Auditor In Last FY?,False
+IND19,"Establishment registered on any TReDS  platform (M1xchange, RXIL, Invoicemart)?",True
+IND20,"Last FY, how many invoices has this establishment uploaded?",True
+IND21,Has establishment received funding from invoices on TReDS platform?,True
+IND22,How long to receive funding from invoice upload on TReDS?,True
+IND23,"Last FY, sold invoices to financial institutions outside of the TReDS platform?",True
+k30,How Much of An Obstacle: Access To Finance,False
+h7a,"The Court System Is Fair, Impartial And Uncorrupted",False
+IND24,Regular payment of taxes by businesses like mine helps society.,True
+IND25,Most firms pay taxes among firms operating in my market,True
+IND26,Not paying taxes is frowned upon among firms operating in my market,True
+j2,"Typical week last year, % senior management time spent on gov regulations?",False
+j3,"Over The Last 12 Months, Was This Establishment Inspected By Tax officials?",False
+j4,Frequency of Inspections/Requirement For Meeting By Tax officials,False
+j5,In Any of These Inspections Was A Gift/Informal Payment Requested ?,False
+j6a,Government Contract Secured (or Attempted) In The Last 12 Months?,False
+j6,% of Value Avg. Establishment Pays In Informal Gifts To Govt To Secure Contract?,False
+j7a,Percent of Total Annual Sales Paid In Informal Payments,False
+j7b,Total Annual Informal Payment,False
+j10,Application To Obtain An Import License Submitted Over The Last 2 Years?,False
+j11,How Many Days Did It Take To Obtain Your Import License?,False
+j12,"When You Applied For An Import License, Was An Informal Gift/Payment Requested?",False
+j13,Application To Obtain An Operating License Submitted Over Last 2 Years?,False
+j14,How Many Days Did It Take To Obtain Your Operating License?,False
+j15,When You Applied For Operating License Was An Informal Gift/Payment Requested?,False
+IND27,Has establishment received any gov support last fiscal year?,True
+IND28,Which government scheme was the main source of benefits?,True
+IND29,Were the benefits useful to grow this establishmentâs activities?,True
+j30a,How Much of An Obstacle: Tax Rates,False
+j30b,How Much of An Obstacle: Tax Administrations,False
+j30c,How Much of An Obstacle: Business Licensing And Permits,False
+j30e,How Much of An Obstacle: Political Instability,False
+j30f,How Much of An Obstacle: Corruption,False
+h30,How Much of An Obstacle: Courts,False
+j30_taxrate_pos,J30: rotation position 1,False
+j30_taxadmin_pos,J30: rotation position 2,False
+j30_permit_pos,J30: rotation position 3,False
+j30_instability_pos,J30: rotation position 4,False
+j30_corruption_pos,J30: rotation position 5,False
+j30_courts_pos,J30: rotation position 6,False
+IND30,Main reason tax admin is obstacle to establishment's current operations?,True
+IND31,Which policies would encourage this establishment the most to pay more in taxes?,True
+l1,"Num. Permanent, Full-Time Employees At End of Last Fiscal Year",False
+COVl2,"Num. Permanent, Full-Time Employees At End of 2 Fiscal Years Ago",False
+l2,"Num. Permanent, Full-Time Employees At End of 3 Fiscal Years Ago",False
+l3a,Num. Full-Time Employees At End of Last FY: Production Workers,False
+l3b,Num. Full-Time Employees At End of Last FY: Non-Production Workers,False
+IND32a,"Num. Permanent, Full-Time Top Managers At End of Last Fiscal Year",False
+IND32b,"Num. Permanent, Full-Time MIddle Managers At End of Last Fiscal Year",False
+l4a1,"Num. of Permanent, Full-Time Skilled Production Workers, Last FY",False
+l4a2,"Num. of Permanent, Full-Time Semi-skilled Production Workers, Last FY",False
+l4b,"Num. of Permanent, Full-Time Low-skilled Production Workers, Last FY",False
+l5a,Num. Full-Time Employees At End of Last FY: Female Production Workers,False
+l5b,Num. Full-Time Employees At End of Last FY: Female Non-Production Workers,False
+l5,Num. Full-Time Employees At End of Last FY: Female,False
+l6,Num. Full-Time Temporary Employees At End of Last FY,False
+l6a,"Female Temporary, Full-Time Workers Employed Throughout Last FY",False
+l8,Avg. Length of Employment of All Full-Time Temporary Employees In Last FY,False
+l9b,% of Full Time Workers Completed High School End of Last FY,False
+l9b1,Number of Full Time Workers Completed High School,False
+l10,"Formal Training Programs For Permanent, Full-Time Employees In Last FY",False
+l11a,% Permanent Full-Time Production Employees Received Formal Training In Last FY,False
+l11a1,Training Programs Amount: Production Full-Time Permanent Employees Trained,False
+l11b,% Permanent Fulltime Nonproduction Employees Received Formal Training In Last FY,False
+l11b1,Training Programs Amount:Non-Production Full-Time Permanent Employees Trained,False
+IND33a,% of total sales spent on training full-time permanent workers Last FY,False
+IND33a1,Total sales (Rupees) spent on training full-time permanent workers Last FY,False
+IND33b,% of total sales spent on training full-time permanent managers Last FY,False
+IND33b1,Total sales (Rupees) spent on training full-time permanent managers Last FY,False
+l12a,% Permanent Full-Time Female Employees Received Formal Training In Last FY,False
+l12a1,Training Programs Amount: Full-Time Permanent Female Employees Trained,False
+l30a,How Much of An Obstacle: Labor Regulations?,False
+l30b,How Much of An Obstacle: Inadequately Educated Workforce?,False
+SARl31,Firm provides childcare facilities or a cash grant / stipend for childcare?,False
+m1a,Biggest Obstacle Affecting The Operation of This Establishment,False
+n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year",False
+IND35,"Annual cost of managers inc. wages, salaries, bonuses, social security payments",True
+n2e,Cost of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year,False
+n2b,Total Annual Costs of Electricity In Last Fiscal Year,False
+n2a1,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last FY minus 1",False
+n2i,Total Annual Cost of Finished Goods/Materials Bought To Resell In Last FY,False
+n2e1,Total Cost of Raw Materials And Intermediate Goods Used In Production,False
+n7a,Cost For Establishment To Re-Purchase All of Its Machinery,False
+a15d,Day,False
+a15m,Month,False
+a15y,Year,False
+a15h,Hour,False
+a15min,Minutes,False
+a16,Perception of The Questions Regarding Opinions And Perceptions,False
+a17,Responses To The Questions About Figures Areâ¦,False
+a18,This Questionnaire Was Completed In:,False
+a19h,"If Option 2 or 3 In A.18, Estimate Duration of The Whole Interview: Hours",False
+a19m,"If Option 2 or 3 In A.18, Estimate Duration of The Whole Interview: Minutes",False
+a13,Supervisor Number,False
+a3b,official Capital City?,False
+a3c,Main Business City?,False
+a3,Size of Locality,False
+d1a2_v4,Main Product/Service ISIC (Rev. 4.0) Code,False
+d1a2,Main Product/Service ISIC (Rev. 3.1) Code,False
+a4b,"Industry Screener Sector, ISIC 3.1",False
+stratificationregioncode,,False
+stratificationsizecode,,False
+stratificationsectorcode,,False
+stratificationpanelcode,,False
+wstrict,Weight according to strict eligibility,False
+wmedian,Weight according to median eligibility,False
+wweak,Weight according to weak eligibility,False
+strata,see notes,False

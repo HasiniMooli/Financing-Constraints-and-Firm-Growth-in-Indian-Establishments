@@ -1,0 +1,11 @@
+Model,Test_Description,Estimate / Wald Chi2,p_value,Conclusion
+Employment DHS (Baseline ln(l2)),Ordered Linear Trend Slope (k30: 0 to 4),b = -0.00934 (Svy SE: 0.00500),p = 0.0618 (Svy) / 0.0320 (HC1),Statistically significant negative linear trend at 5% level
+Employment DHS (Baseline ln(l2)),Joint Wald Test (All 4 Dummies = 0),Chi2(4) = 7.276,p = 0.1220,Jointly marginally significant (p = 0.122)
+Employment DHS (Baseline ln(l2)),Adjacent Step: Moderate vs Minor (2 - 1),Delta = -0.0015 | Chi2(1) = 0.010,p = 0.9185,Step difference not statistically distinguishable from 0
+Employment DHS (Baseline ln(l2)),Adjacent Step: Major vs Moderate (3 - 2),Delta = -0.0139 | Chi2(1) = 0.649,p = 0.4206,Step difference not statistically distinguishable from 0
+Employment DHS (Baseline ln(l2)),Adjacent Step: Very Severe vs Major (4 - 3),Delta = -0.0288 | Chi2(1) = 1.681,p = 0.1948,Step difference not statistically distinguishable from 0
+Sales DHS (Current ln(l1)),Ordered Linear Trend Slope (k30: 0 to 4),b = -0.01091 (Svy SE: 0.00631),p = 0.0836 (Svy) / 0.0480 (HC1),Statistically significant negative linear trend at 5% level
+Sales DHS (Current ln(l1)),Joint Wald Test (All 4 Dummies = 0),Chi2(4) = 4.022,p = 0.4030,Jointly not statistically significant (p = 0.403)
+Sales DHS (Current ln(l1)),Adjacent Step: Moderate vs Minor (2 - 1),Delta = -0.0142 | Chi2(1) = 0.495,p = 0.4815,Step difference not statistically distinguishable from 0
+Sales DHS (Current ln(l1)),Adjacent Step: Major vs Moderate (3 - 2),Delta = -0.0013 | Chi2(1) = 0.003,p = 0.9551,Step difference not statistically distinguishable from 0
+Sales DHS (Current ln(l1)),Adjacent Step: Very Severe vs Major (4 - 3),Delta = -0.0192 | Chi2(1) = 0.327,p = 0.5677,Step difference not statistically distinguishable from 0

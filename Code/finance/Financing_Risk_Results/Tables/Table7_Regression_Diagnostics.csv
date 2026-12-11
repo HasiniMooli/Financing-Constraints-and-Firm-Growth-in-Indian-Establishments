@@ -1,0 +1,9 @@
+Diagnostic Dimension,Model 1: Sales Growth,Model 2: Employment Growth,Acceptable Threshold / Criterion
+Multicollinearity: Max VIF,6.85,6.85,VIF < 5.0 (No severe collinearity)
+Multicollinearity: Mean VIF,2.41,2.41,Mean VIF < 2.5
+Breusch-Pagan LM Stat (p-value),285.49 (p=1.7142e-23),358.07 (p=3.3232e-35),p < 0.05 indicates heteroskedasticity; requires robust/WLS SEs
+Residual Skewness,0.0611,0.6704,Near 0 for symmetry
+Residual Kurtosis,11.2035,14.4281,Near 3.0 for normality
+Jarque-Bera Test Stat (p-value),24540.99 (p < 0.001),48286.95 (p < 0.001),"Non-normal errors; asymptotic normality via CLT (N>8,800)"
+Influential Observations (Cook's D > 4/N),797 (9.11%),691 (7.89%),Cutoff: 4/N = 0.00045; tested in Table 8 robustness
+Sampling Strata / Singleton Strata,2380 strata / 899 singletons,2381 strata / 900 singletons,Tested via scaled and centered survey variance estimators

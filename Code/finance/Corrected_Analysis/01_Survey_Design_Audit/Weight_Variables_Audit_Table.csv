@@ -1,0 +1,4 @@
+Weight Variable,Description,Valid Count,Missing Count,Minimum,Maximum,Mean,Sum,Non-Positive Count
+wmedian,Median eligibility weight,9376,0,1.0,2806.318359375,205.7331,1928953.62,0
+wstrict,Strict eligibility weight,9376,0,1.0,3009.133544921875,134.9713,1265491.0,0
+wweak,Weak eligibility weight,9376,0,1.0,2951.802978515625,221.0587,2072646.0,0
